@@ -1,0 +1,515 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  list-style: none;
+  text-decoration: none;
+}
+
+.container {
+  max-width: calc(100% - 32px);
+  margin: 0 auto;
+}
+
+header {
+  background: #fff;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 44px;
+}
+
+header nav .hamburger-action {
+  display: none;
+}
+
+header nav .hamburger-action:checked ~ .menu {
+  display: block;
+}
+
+header nav .hamburger-action:checked ~ label .hamburger .bars {
+  display: none;
+}
+
+header nav .hamburger-action:checked ~ label .hamburger .close {
+  display: block;
+}
+
+header nav .hamburger .bars {
+  display: block;
+}
+
+header nav .hamburger .close {
+  display: none;
+}
+
+header nav .menu {
+  display: none;
+  background: #0000EC;
+  color: #fff;
+  position: absolute;
+  width: 100%;
+  top: 44px;
+  left: 0;
+}
+
+header nav .menu li {
+  color: #fff;
+  padding: 16px;
+  font-family: "IBM Plex Mono", monospace;
+}
+
+header nav .menu li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.main .container .titulo {
+  color: #060A24;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 36px;
+  width: 60%;
+  font-weight: 400;
+  margin-top: 29px;
+}
+
+.main .container .world {
+  text-decoration: line-through;
+}
+
+.main .container .dot {
+  color: #0000EC;
+}
+
+.main .container p {
+  font-size: 14px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  line-height: 22px;
+  width: 100%;
+  margin: 16px 0 27px;
+}
+
+.main .container .desktop {
+  display: none;
+}
+
+.main .container .btn {
+  background: #00F3BB;
+  color: #060A24;
+  width: 100%;
+  font-size: 16px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 500;
+  padding: 13px 0;
+  cursor: pointer;
+  margin: 20px auto 24px;
+  border: none;
+  display: flex;
+  justify-content: center;
+}
+
+.main .container .btn:hover {
+  color: #fff;
+  background-image: linear-gradient(225deg, #0000FE 0%, #00F0B8 100%);
+}
+
+.episodios .container {
+  max-width: 90%;
+}
+
+.episodios .container h2 {
+  margin: 104px 0 10px;
+  font-size: 36px;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 400;
+  color: #fff;
+}
+
+.episodios .container .podcast {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  flex-direction: column;
+}
+
+.episodios .container .podcast .spotify {
+  width: 92vw;
+  height: 232px;
+  margin-top: 10px;
+  border: none;
+}
+
+.origenes .container {
+  max-width: 90%;
+}
+
+.origenes .container img {
+  width: 100%;
+  margin-top: 48px;
+}
+
+.origenes .container .nosotros h2 {
+  font-size: 36px;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 400;
+  color: #060A24;
+  margin: 27px 0 14px;
+}
+
+.origenes .container .nosotros p {
+  color: #060A24;
+  font-family: "IBM Plex Mono", monospace;
+  margin: 27px 0 24px;
+  line-height: 22px;
+}
+
+.estelares .container h2 {
+  font-size: 36px;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 400;
+  color: #060A24;
+  margin: 27px 0 14px;
+}
+
+.estelares .mujeres {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  flex-direction: column;
+}
+
+.estelares .mujeres .programadoras {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-around;
+}
+
+.temas-section {
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.temas-section .container {
+  width: 100%;
+}
+
+.temas-section .container h2 {
+  font-size: 36px;
+  font-weight: 400;
+  color: #060A24;
+  margin: 27px 0 14px;
+}
+
+.temas-section .container .svg {
+  text-align: center;
+  margin: 37px 0 13px;
+}
+
+.temas-section .container .svg li {
+  align-content: center;
+  margin: 65px 0 36px;
+}
+
+.temas-section .container .svg li h3 {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 600;
+  color: #060A24;
+  font-size: 24px;
+  text-align: center;
+  margin: 13px 0;
+}
+
+.novedades .container {
+  max-width: 100%;
+}
+
+.novedades .container .formaBottom {
+  height: 341px;
+  z-index: -1;
+  margin-top: 42px;
+  background: linear-gradient(225deg, blue 0%, #0000a3 100%);
+  clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 100%);
+}
+
+.novedades .container .formaBottom h2 {
+  font-family: "IBM Plex Sans", sans-serif;
+  color: #fff;
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 42px;
+  padding: 64px 16px 0;
+  text-align: center;
+}
+
+.novedades .container .formaBottom .btn {
+  background: #00F3BB;
+  color: #060A24;
+  width: 90%;
+  text-align: center;
+  font-size: 16px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 500;
+  padding: 13px 0;
+  cursor: pointer;
+  margin: 49px 16px 67px;
+  border: none;
+  display: flex;
+  justify-content: center;
+}
+
+.novedades .container .formaBottom .btn:hover {
+  background-image: linear-gradient(225deg, #0000FE 0%, #00F0B8 100%);
+  color: #fff;
+}
+
+.background {
+  z-index: -1;
+  height: 1203.5px;
+  margin-top: 347px;
+  width: 100%;
+  background: linear-gradient(225deg, blue 0%, #0000a3 100%);
+  clip-path: polygon(0 3%, 100% 0, 100% 97%, 0 100%);
+  position: absolute;
+}
+
+footer .container {
+  text-align: center;
+}
+
+footer .container p {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 14px;
+  color: #060A24;
+  line-height: 22px;
+  margin: 24px 0 16px;
+}
+
+footer .container .iconos {
+  margin-bottom: 32px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+}
+
+footer .container .iconos a {
+  color: #060A24;
+}
+
+/* ---------------- MEDIA QUERIES ---------------- */
+
+@media (min-width: 780px) {
+  .container {
+    max-width: 1240px;
+  }
+
+  header nav {
+    height: 80px;
+  }
+
+  header nav .logonav {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    justify-content: start;
+    position: absolute;
+  }
+
+  header nav .hamburger {
+    display: none;
+  }
+
+  header nav .menu {
+    display: block;
+    position: static;
+    width: auto;
+    background: #fff;
+  }
+
+  header nav .menu li {
+    display: inline-block;
+  }
+
+  header nav .menu li a {
+    margin: 24px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 16px;
+    color: #060A24;
+    line-height: 28px;
+  }
+
+  header nav .menu li a:hover {
+    text-decoration: line-through;
+    color: #00F3BB;
+    font-weight: 500;
+  }
+
+  .main .container {
+    max-width: 1040px;
+  }
+
+  .main .container .titulo {
+    font-size: 64px;
+    margin-top: 120px;
+    padding: 10px 0;
+    width: 100%;
+    text-align: left;
+  }
+
+  .main .container p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .main .container .mobile {
+    display: none;
+  }
+
+  .main .container .desktop {
+    display: block;
+  }
+
+  .main .container .btn {
+    max-width: 226px;
+    height: 24px;
+    font-size: 18px;
+    padding: 16px 0;
+    margin-top: 56px;
+    margin-left: 0;
+  }
+
+  .episodios .container {
+    max-width: 1040px;
+  }
+
+  .episodios .container h2 {
+    margin: 204px 0 26px;
+    font-size: 48px;
+  }
+
+  .episodios .container .podcast {
+    width: 100%;
+    margin-top: 26px;
+    display: grid;
+    gap: 72px;
+    grid-template-columns: 584px 584px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .episodios .container .podcast .spotify {
+    width: 584px;
+    height: 232px;
+  }
+
+  .origenes .container {
+    max-width: 1040px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 64px;
+  }
+
+  .origenes .container img {
+    max-width: 457.6px;
+  }
+
+  .origenes .container .nosotros {
+    max-width: 464px;
+  }
+
+  .estelares .container {
+    max-width: 1040px;
+  }
+
+  .estelares .container h2 {
+    margin-top: 64px;
+    font-size: 48px;
+  }
+
+  .estelares .mujeres {
+    width: 100%;
+    margin-top: 36px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .estelares .programadoras {
+    width: 480px;
+    margin: auto 0;
+  }
+
+  .temas-section .container {
+    max-width: 1040px;
+  }
+
+  .temas-section .container h2 {
+    font-size: 48px;
+    margin: 64px 0 56px;
+  }
+
+  .temas-section .container .svg {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .temas-section .container .svg img {
+    width: 260px;
+    height: 130px;
+  }
+
+  .temas-section .container .svg h3 {
+    font-size: 24px;
+    margin-top: 13px;
+  }
+
+  .novedades .container .formaBottom {
+    height: 518px;
+    width: 100%;
+    background: linear-gradient(225deg, blue 0%, #0000a3 100%);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .novedades .container .formaBottom h2 {
+    font-size: 48px;
+    padding: 213px 0 36px;
+  }
+
+  .novedades .container .formaBottom .btn {
+    width: 345px;
+    height: 24px;
+    font-size: 18px;
+    padding: 16px 0;
+    margin: 0 auto;
+  }
+
+  .background {
+    height: 1042px;
+    margin-top: 549px;
+    clip-path: polygon(0 7%, 100% 0, 100% 93%, 0 100%);
+  }
+
+  footer .container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  footer .container p {
+    margin: 36px 0 32px;
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  footer .container .iconos {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+  }
+
+  footer .container .iconos li {
+    margin-left: 37px;
+  }
+}
